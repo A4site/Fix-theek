@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founders & Leadership | Fixtheek</title>
+    <meta name="description" content="Learn about Fixtheek's founding leadership, governance structure, and how to connect with us via email.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #121212;
+            --bg-card: #161616;
+            --text-primary: #f5f5f3;
+            --text-secondary: #a1a1aa;
+            --accent: #d4af37;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-hover: rgba(212, 175, 55, 0.4);
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+        }
+
+        body {
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.9rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        /* LOGO FILE SLOT (NAVBAR) */
+        .site-logo-nav {
+            height: 52px;
+            width: auto;
+            max-width: 230px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.86rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--text-primary);
+        }
+
+        .btn-outline {
+            padding: 0.55rem 1.3rem;
+            border: 1px solid var(--accent);
+            color: var(--text-primary) !important;
+            border-radius: 2px;
+        }
+
+        /* Page Header */
+        .page-hero {
+            padding: 8.5rem 2rem 3.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-tag {
+            font-size: 0.76rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 0.7rem;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.3rem, 4.3vw, 3.8rem);
+            font-weight: 500;
+            line-height: 1.15;
+            max-width: 820px;
+            margin-bottom: 1.2rem;
+        }
+
+        .page-hero p {
+            color: var(--text-secondary);
+            max-width: 680px;
+            font-size: 1rem;
+            font-weight: 300;
+        }
+
+        section {
+            padding: 4.5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 3rem;
+            border-left: 2px solid var(--accent);
+            padding-left: 1.4rem;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.9rem, 3.2vw, 2.8rem);
+            font-weight: 500;
+        }
+
+        /* Founders & Governance Narrative */
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .story-text p {
+            color: var(--text-secondary);
+            margin-bottom: 1.3rem;
+            font-weight: 300;
+            font-size: 0.98rem;
+        }
+
+        .story-text strong {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .milestone-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 2.2rem;
+        }
+
+        .milestone-item {
+            padding-bottom: 1.4rem;
+            margin-bottom: 1.4rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .milestone-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .milestone-item span {
+            color: var(--accent);
+            font-size: 0.76rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .milestone-item h4 {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin-bottom: 0.35rem;
+        }
+
+        .milestone-item p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        /* Leadership Cards */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .leader-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        .leader-card:hover {
+            border-color: var(--border-hover);
+        }
+
+        .leader-card.founder-highlight {
+            border-color: rgba(212, 175, 55, 0.25);
+        }
+
+        .photo-frame {
+            width: 100%;
+            aspect-ratio: 4 / 4.2;
+            background: #1a1a1a;
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-secondary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-placeholder-text {
+            font-size: 0.74rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            opacity: 0.55;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .leader-info {
+            padding: 1.7rem;
+        }
+
+        .leader-role {
+            font-size: 0.73rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .leader-name {
+            font-family: var(--font-serif);
+            font-size: 1.65rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+            min-height: 2.2rem;
+        }
+
+        .name-blank {
+            display: inline-block;
+            width: 140px;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+            vertical-align: middle;
+        }
+
+        .leader-bio {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 3rem;
+        }
+
+        .contact-details h3 {
+            font-family: var(--font-serif);
+            font-size: 1.9rem;
+            font-weight: 500;
+            margin-bottom: 0.9rem;
+        }
+
+        .contact-details p {
+            color: var(--text-secondary);
+            font-size: 0.94rem;
+            margin-bottom: 1.8rem;
+            font-weight: 300;
+        }
+
+        .info-block {
+            margin-bottom: 1.4rem;
+        }
+
+        .info-block label {
+            display: block;
+            font-size: 0.74rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+        }
+
+        .info-block a, .info-block span {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.98rem;
+        }
+
+        .info-block a:hover {
+            color: var(--accent);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.95rem;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            border-color: var(--accent);
+        }
+
+        .btn-submit {
+            padding: 0.95rem 2rem;
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            border: none;
+            font-size: 0.84rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background: var(--accent);
+        }
+
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 2.8rem 2rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 860px) {
+            .site-logo-nav {
+                height: 44px;
+            }
+            .story-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                padding: 1.8rem;
+            }
+            .nav-links { gap: 1rem; }
+            .nav-links a { font-size: 0.76rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="Fixtheek Home">
+                <!-- PUT YOUR LOGO FILE NAME IN src="..." BELOW -->
+                <img src="logo.jpeg" alt="Fixtheek Logo" class="site-logo-nav">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#vision">Future Lab</a></li>
+                <li><a href="about.html" class="active btn-outline">Founders & Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-hero">
+            <span class="section-tag">About Fixtheek &bull; ESTD. SEPTEMBER 2026</span>
+            <h1>Founder-Led Vision, Disciplined Execution.</h1>
+            <p>Fixtheek was conceptualized and established in September 2026 with a singular focus: building dependable software solutions today while steadily laying the groundwork for a future hyperlocal ecosystem.</p>
+        </div>
+
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Governance & Direction</span>
+                <h2 class="section-title">How Fixtheek Operates</h2>
+            </div>
+
+            <div class="story-grid">
+                <div class="story-text">
+                    <p>
+                        Fixtheek is jointly led from the ground up by its founding duo, <strong>Abhiraj Kumar (Founder)</strong> and <strong>Aryan Kumar (Co-Founder)</strong>, who originated the concept in September 2026. Together, they hold primary stewardship over Fixtheek’s core vision, product architecture, technology roadmap, and all strategic decisions.
+                    </p>
+                    <p>
+                        To ensure focused execution as client engagements grow, operational functions—including marketing outreach, client coordination, documentation, and internal administration—are delegated under the direct mandate and approval of the Founder and Co-Founder to executive and HR leadership.
+                    </p>
+                    <p>
+                        Our approach remains deliberately grounded: deliver high-standard websites, mobile apps, and software today, while methodically engineering the foundation for our long-term hyperlocal platform.
+                    </p>
+                </div>
+
+                <div class="milestone-card">
+                    <div class="milestone-item">
+                        <span>Estd. September 2026</span>
+                        <h4>Concept & Strategic Blueprint</h4>
+                        <p>Co-created by Abhiraj Kumar and Aryan Kumar in Muzaffarpur with a "Local to Global" vision.</p>
+                    </div>
+                    <div class="milestone-item">
+                        <span>Current Focus &bull; Active</span>
+                        <h4>Web, App & Software Engineering</h4>
+                        <p>Partnering with businesses and institutions to build custom digital platforms and software tools.</p>
+                    </div>
+                    <div class="milestone-item">
+                        <span>Long-Term Horizon &bull; In Research</span>
+                        <h4>Hyperlocal Service Infrastructure</h4>
+                        <p>Gradual, phase-wise R&D toward a unified consumer and service-provider ecosystem.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-header">
+                <span class="section-tag">Leadership Structure</span>
+                <h2 class="section-title">Founders & Executive Team</h2>
+            </div>
+
+            <div class="team-grid">
+                <!-- Founder -->
+                <div class="leader-card founder-highlight">
+                    <div class="photo-frame">
+                        <!-- Replace with: <img src="abhiraj.jpg" alt="Abhiraj Kumar"> -->
+                        <div class="photo-placeholder-text">Founder Photo<br>(Add abhiraj.jpg)</div>
+                    </div>
+                    <div class="leader-info">
+                        <span class="leader-role">Founder</span>
+                        <h3 class="leader-name">Abhiraj Kumar</h3>
+                        <p class="leader-bio">Co-originator of Fixtheek. Jointly directs core strategy, product engineering, system architecture, and overall company governance alongside the Co-Founder.</p>
+                    </div>
+                </div>
+
+                <!-- Co-Founder -->
+                <div class="leader-card founder-highlight">
+                    <div class="photo-frame">
+                        <!-- Replace with: <img src="aryan.jpg" alt="Aryan Kumar"> -->
+                        <div class="photo-placeholder-text">Co-Founder Photo<br>(Add aryan.jpg)</div>
+                    </div>
+                    <div class="leader-info">
+                        <span class="leader-role">Co-Founder</span>
+                        <h3 class="leader-name">Aryan Kumar</h3>
+                        <p class="leader-bio">Co-originator of Fixtheek. Jointly steers core operations, strategic decision-making, business direction, and platform execution with the Founder.</p>
+                    </div>
+                </div>
+
+                <!-- CEO -->
+                <div class="leader-card">
+                    <div class="photo-frame">
+                        <!-- Replace with: <img src="ceo.jpg" alt="Chief Executive Officer"> -->
+                        <div class="photo-placeholder-text">Executive Photo<br>(Reserved)</div>
+                    </div>
+                    <div class="leader-info">
+                        <span class="leader-role">Chief Executive Officer (CEO)</span>
+                        <h3 class="leader-name"><span class="name-blank" aria-label="Position Open"></span></h3>
+                        <p class="leader-bio">Executes external growth initiatives, strategic partnerships, and market outreach under the strategic direction and approval of the Founders.</p>
+                    </div>
+                </div>
+
+                <!-- HR & Executive Officer -->
+                <div class="leader-card">
+                    <div class="photo-frame">
+                        <!-- Replace with: <img src="hr.jpg" alt="HR & Executive Officer"> -->
+                        <div class="photo-placeholder-text">Executive Photo<br>(Reserved)</div>
+                    </div>
+                    <div class="leader-info">
+                        <span class="leader-role">HR & Executive Officer</span>
+                        <h3 class="leader-name"><span class="name-blank" aria-label="Position Open"></span></h3>
+                        <p class="leader-bio">Manages client communications, marketing execution, official documentation, and team coordination with authorization from the Founder and Co-Founder.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <span class="section-tag">Connect Via Email</span>
+                    <h3>Start a Conversation</h3>
+                    <p>Whether you need a custom website, mobile application, or software solution, write to us directly. New client inquiries are handled via our official email.</p>
+
+                    <div class="info-block">
+                        <label>Official Client Desk</label>
+                        <a href="mailto:fixtheek@gmail.com">fixtheek@gmail.com</a>
+                    </div>
+
+                    <div class="info-block">
+                        <label>Office Location</label>
+                        <span>Alkapuri, Bhagwanpur, Muzaffarpur, Bihar — 842001</span>
+                    </div>
+
+                    <div class="info-block">
+                        <label>Instagram</label>
+                        <a href="https://instagram.com/fixtheek" target="_blank" rel="noopener noreferrer">@fixtheek</a>
+                    </div>
+                </div>
+
+                <form id="inquiryForm" onsubmit="handleInquiry(event)">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name or Business Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="service">
+                            <option value="Website Development">Website Development</option>
+                            <option value="Mobile App Development">Mobile App Development</option>
+                            <option value="Custom Software Development">Custom Software Development</option>
+                            <option value="General / Partnership Inquiry">General / Partnership Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder="Briefly describe what you want to build..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Compose Email to Fixtheek</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fixtheek &bull; Estd. September 2026 &bull; Alkapuri, Bhagwanpur, Muzaffarpur, Bihar 842001 &bull; Local to Global</p>
+    </footer>
+
+    <script>
+        function handleInquiry(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value.trim();
+
+            const subject = encodeURIComponent(`[Fixtheek Client Inquiry] ${service} — ${name}`);
+            const body = encodeURIComponent(`Client / Organization: ${name}\nReply Email: ${email}\nRequirement: ${service}\n\nProject Details:\n${message}`);
+            window.location.href = `mailto:fixtheek@gmail.com?subject=${subject}&body=${body}`;
+        }
+    </script>
+
+</body>
+</html>
