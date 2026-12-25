@@ -57,11 +57,11 @@ export async function loadPublicReviews() {
 }
 
 document.addEventListener("click", (e) => {
-  const star = e.target.closest("[data-rating], [data-value]");
+  const star = e.target.closest("[data-rating], [data-value], [data-star]");
   if (!star) return;
   const form = star.closest('form[data-ft-form="review"]');
   if (!form) return;
-  const val = Number(star.dataset.rating || star.dataset.value || 5);
+  const val = Number(star.dataset.rating || star.dataset.value || star.dataset.star || 5);
   form.dataset.rating = String(val);
 });
 
@@ -75,7 +75,7 @@ document.addEventListener("submit", async (e) => {
   e.stopImmediatePropagation();
 
   const fd = new FormData(form);
-  const statusEl = form.querySelector("[data-ft-status]");
+  const statusEl = form.querySelector("[data-ft-status]") || form.querySelector("#feedbackStatus");
   const setStatus = (msg) => {
     if (statusEl) statusEl.textContent = msg;
   };
@@ -86,7 +86,11 @@ document.addEventListener("submit", async (e) => {
     ).trim();
     const role = String(fd.get("role") || form.querySelector("#reviewerRole")?.value || "").trim();
     const rawComment = String(
-      fd.get("comment") || fd.get("message") || form.querySelector("#reviewComment")?.value || ""
+      fd.get("comment") ||
+        fd.get("message") ||
+        form.querySelector("#feedbackMessage")?.value ||
+        form.querySelector("#reviewComment")?.value ||
+        ""
     ).trim();
     const rating = Number(form.dataset.rating || fd.get("rating") || 5);
     const comment = role ? `${rawComment} — (${role})` : rawComment;
